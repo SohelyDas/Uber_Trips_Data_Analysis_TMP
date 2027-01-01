@@ -1,0 +1,4 @@
+hypothesis,statistic,p_value,effect,effect_metric
+City vs cancellation,3.1405660700381555,0.6783249312802149,0.007925359386221114,Cramer's V
+Distance vs fare,0.8708105885179446,0.0,0.8708105885179446,Spearman rho
+Payment vs completed fare,1.1949649232280297,0.7542121827108225,0.0,Epsilon-squared

@@ -1,0 +1,16 @@
+,value
+requests,50000.0
+completed,42540.0
+completion_rate,0.8508
+cancelled,4984.0
+cancellation_rate,0.09968
+no_show,2476.0
+no_show_rate,0.04952
+completed_gross_fares,679684.88
+average_completed_fare,15.977547719793137
+median_completed_fare,15.43
+mean_completed_distance_km,7.0087736248236965
+short_completed_share,0.2524917724494593
+completed_fare_upper_outlier_count,425.0
+drivers,8963.0
+riders,38352.0

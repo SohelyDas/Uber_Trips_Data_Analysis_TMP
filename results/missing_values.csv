@@ -1,0 +1,15 @@
+,missing
+trip_id,0
+driver_id,0
+rider_id,0
+city,0
+pickup_lat,0
+pickup_lng,0
+drop_lat,0
+drop_lng,0
+distance_km,0
+fare_amount,0
+status,0
+payment_method,0
+pickup_time,0
+drop_time,0

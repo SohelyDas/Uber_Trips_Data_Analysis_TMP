@@ -1,0 +1,11 @@
+,count
+unique_trips,50000
+duplicate_rows,0
+missing_cells,0
+unparseable_pickup,0
+unparseable_drop,0
+negative_fares,0
+negative_distance,0
+nonpositive_duration,3
+zero_distance,3
+invalid_coordinate_bounds,0
